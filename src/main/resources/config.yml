@@ -1,0 +1,25 @@
+# 数据库配置
+database:
+  type: "sqlite" # mysql 或 sqlite
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "minecraft"
+    username: "root"
+    password: ""
+    pool-size: 10
+  sqlite:
+    file: "plugins/MaoyuChatLogger/chat.db"
+
+# 插件设置
+settings:
+  log-public-chat: true
+  log-private-messages: true
+  log-commands: false
+  max-log-days: 30
+  auto-cleanup: true
+
+# 查询设置
+query:
+  max-results: 100
+  time-format: "yyyy-MM-dd HH:mm:ss"

@@ -1,0 +1,35 @@
+name: MaoyuChatLogger
+version: 1.0.0
+main: com.maoyu.maoyuchatlogger.MaoyuChatLogger
+api-version: "1.21"
+description: Advanced chat logging plugin with hot reload support
+author: Maoyu
+
+commands:
+  maoyu:
+    description: Main command for MaoyuChatLogger
+    usage: /<command> [help|reload|query|stats]
+    aliases: [mcl, chatlog]
+    permission: maoyuchatlogger.use
+    permission-message: You don't have permission to use this command.
+
+permissions:
+  maoyuchatlogger.*:
+    description: Gives access to all MaoyuChatLogger commands
+    children:
+      maoyuchatlogger.use: true
+      maoyuchatlogger.reload: true
+      maoyuchatlogger.query: true
+      maoyuchatlogger.stats: true
+  maoyuchatlogger.use:
+    description: Allows using the main command
+    default: true
+  maoyuchatlogger.reload:
+    description: Allows reloading the plugin configuration
+    default: op
+  maoyuchatlogger.query:
+    description: Allows querying chat logs
+    default: op
+  maoyuchatlogger.stats:
+    description: Allows viewing statistics
+    default: true

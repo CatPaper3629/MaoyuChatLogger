@@ -1,0 +1,29 @@
+prefix: "&6[MaoyuChatLogger] &r"
+
+# 帮助信息
+help-header: "&6===== MaoyuChatLogger 帮助 ====="
+help-help: "&e/maoyu help &7- 显示帮助信息"
+help-reload: "&e/maoyu reload &7- 重载插件配置"
+help-query: "&e/maoyu query <玩家> [数量] &7- 查询聊天记录"
+help-stats: "&e/maoyu stats &7- 显示统计信息"
+help-footer: "&6============================="
+
+# 命令消息
+no-permission: "&c你没有权限使用此命令！"
+reload-success: "&a配置重载成功！"
+reload-failed: "&c配置重载失败: {0}"
+invalid-player: "&c玩家 '{0}' 不存在或没有聊天记录！"
+query-header: "&6===== {0} 的聊天记录 ====="
+query-format: "&f[{0}] &e{1}: &7{2}"
+query-empty: "&c未找到聊天记录！"
+query-footer: "&6============================="
+
+# 统计信息
+stats-header: "&6===== 聊天记录统计 ====="
+stats-total: "&e总记录数: &f{0}"
+stats-players: "&e记录玩家数: &f{1}"
+stats-footer: "&6======================="
+
+# 错误消息
+database-error: "&c数据库错误: {0}"
+command-error: "&c命令执行错误: {0}"
